@@ -5,6 +5,7 @@ import TechStrip from "@/components/TechStrip";
 import About from "@/components/About";
 import Portfolio from "@/components/Portfolio";
 import Contact from "@/components/Contact";
+import { CopyrightYear } from "@/components/CopyrightYear";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -21,9 +22,9 @@ export default function Home() {
       <footer className="py-8 border-t border-neutral-900 text-center text-sm text-neutral-500 flex flex-col items-center justify-center gap-2">
         <div className="flex items-center justify-center gap-2">
           <span>Designed by</span>
-          <a 
-            href="https://tombergson.eu" 
-            target="_blank" 
+          <a
+            href="https://tombergson.eu"
+            target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center hover:opacity-80 transition-opacity"
           >
@@ -36,12 +37,12 @@ export default function Home() {
             />
           </a>
         </div>
-        
+
         <div className="flex items-center justify-center gap-2">
-          <span>© {new Date().getFullYear()} Copyright |</span>
-          <a 
-            href="https://tombergson.eu" 
-            target="_blank" 
+          <span>© <CopyrightYear /> Copyright |</span>
+          <a
+            href="https://tombergson.eu"
+            target="_blank"
             rel="noopener noreferrer"
             className="hover:text-neutral-300 transition-colors"
           >
@@ -50,8 +51,8 @@ export default function Home() {
         </div>
 
         <div className="flex items-center justify-center">
-          <Link 
-            href="/privacy-policy" 
+          <Link
+            href="/privacy-policy"
             className="hover:text-neutral-300 transition-colors underline underline-offset-4"
           >
             Privacy Policy
